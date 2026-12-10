@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="/star-pixel-icon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/star-pixel-icon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/star-pixel-icon-16.png">
+  <link rel="apple-touch-icon" href="/star-pixel-icon-180.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://starpixelgames.com/turbo-tourist/" />
+  <meta property="og:title" content="Turbo Tourist — Race to the World's Landmarks | Star Pixel Games" />
+  <meta property="og:description" content="An arcade driving game for kids 6+. Seven cities, a garage of SUVs and secret bonus tracks. No ads, no tracking, no in-app purchases. Play the free New York drive." />
+  <meta property="og:image" content="https://starpixelgames.com/og-turbo-tourist.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:site_name" content="Star Pixel Games" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Turbo Tourist — Race to the World's Landmarks" />
+  <meta name="twitter:description" content="An arcade driving game for kids 6+. No ads, no tracking, no in-app purchases. Play the free New York drive." />
+  <meta name="twitter:image" content="https://starpixelgames.com/og-turbo-tourist.png" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turbo Tourist — Race to the World's Landmarks</title>
+  <meta name="description" content="Turbo Tourist: race your SUV through New York, Paris, London, Tokyo and more to reach the landmark on time. For kids 6+. No ads, no tracking, no in-app purchases. $2.99 one-time." />
+  <link rel="canonical" href="https://starpixelgames.com/turbo-tourist/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #08090d;
+      --surface: #111318;
+      --surface-2: #181b22;
+      --border: #1e2430;
+      --text: #b8bec9;
+      --text-muted: #5c6370;
+      --heading: #f0f2f5;
+      --accent: #fbbf24;
+      --accent-glow: rgba(251, 191, 36, 0.15);
+      --accent-dim: rgba(251, 191, 36, 0.08);
+      --green: #34d399;
+      --green-dim: rgba(52, 211, 153, 0.08);
+      --blue: #38bdf8;
+      --pink: #f472b6;
+      --purple: #a78bfa;
+    }
+
+    body {
+      font-family: 'DM Sans', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed; inset: 0; opacity: 0.02;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    /* ===== GLOBAL NAV (do not edit) ===== */
+    .site-nav { padding: 18px 0; border-bottom: 1px solid var(--border); }
+    .nav-inner { max-width: 720px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-star { width: 22px; height: 22px; }
+    .nav-brand-text { font-family: 'DM Sans', -apple-system, sans-serif; font-weight: 700; font-size: 16px; color: var(--heading); letter-spacing: 0.3px; }
+    .nav-brand-text .star-word { color: var(--accent); }
+    .nav-links { display: flex; gap: 20px; }
+    .nav-links a { font-size: 13px; color: var(--text-muted); text-decoration: none; font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--accent); }
+
+    /* ===== CONTAINER ===== */
+    .container { max-width: 720px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 60px 0 50px;
+      position: relative;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -60px; left: 50%; transform: translateX(-50%);
+      width: 500px; height: 350px;
+      background: radial-gradient(ellipse, rgba(255,215,0,.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-icon { font-size: 72px; margin-bottom: 16px; display: block; }
+
+    .hero-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(32px, 6vw, 48px);
+      font-weight: 800;
+      color: var(--heading);
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 12px;
+    }
+
+    .hero-title span { color: var(--accent); }
+
+    .hero-desc {
+      font-size: 17px;
+      color: var(--text);
+      max-width: 460px;
+      margin: 0 auto 28px;
+    }
+
+    .price-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 24px;
+      border-radius: 28px;
+      background: var(--accent-glow);
+      border: 1px solid rgba(251,191,36,.2);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+
+    .price-badge small {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .store-buttons {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+
+    .store-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--heading);
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      transition: border-color 0.2s, transform 0.2s;
+      font-family: 'DM Sans', sans-serif;
+    }
+
+    .store-btn:hover {
+      border-color: rgba(251,191,36,.3);
+      transform: translateY(-2px);
+    }
+
+    .store-btn .icon { font-size: 22px; }
+
+    .store-coming { color: var(--text-muted); font-size: 13px; font-style: italic; }
+
+    /* Features */
+    .features {
+      padding: 50px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+    }
+
+    .feature {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+    }
+
+    .feature-icon { font-size: 28px; margin-bottom: 8px; }
+
+    .feature-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--heading);
+      margin-bottom: 4px;
+    }
+
+    .feature-desc { font-size: 13px; color: var(--text-muted); line-height: 1.5; }
+
+    /* How to play */
+    .howto {
+      padding: 50px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-label {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-heading {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(22px, 4vw, 28px);
+      font-weight: 700;
+      color: var(--heading);
+      letter-spacing: -0.02em;
+      margin-bottom: 24px;
+    }
+
+    .howto-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .howto-step {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 22px;
+    }
+
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: var(--accent-glow);
+      border: 1px solid rgba(251,191,36,.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .step-text {
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .step-text strong { color: var(--heading); }
+
+    /* Safety */
+    .safety {
+      padding: 50px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .safety-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .safety-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .safety-check { color: var(--green); font-size: 16px; }
+    .safety-cross { color: #ef4444; font-size: 16px; }
+
+    /* ===== FOOTER (do not edit) ===== */
+    .footer { padding: 40px 0; border-top: 1px solid var(--border); text-align: center; color: var(--text-muted); font-size: 13px; }
+    .footer-logo { display: flex; justify-content: center; align-items: center; gap: 10px; margin-bottom: 16px; }
+    .footer-logo svg { width: 24px; height: 24px; }
+    .footer-logo-text { font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 14px; color: var(--heading); letter-spacing: 0.5px; }
+    .footer-logo-text .star-word { color: var(--accent); }
+    .footer-links { display: flex; gap: 20px; justify-content: center; margin-bottom: 12px; flex-wrap: wrap; }
+    .footer-links a { color: var(--text-muted); text-decoration: none; font-weight: 500; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--accent); }
+    .footer-social { display: flex; gap: 20px; justify-content: center; margin-bottom: 12px; }
+    .footer-social a { color: var(--text-muted); text-decoration: none; font-weight: 500; font-size: 13px; transition: color 0.2s; }
+    .footer-social a:hover { color: var(--accent); }
+    .footer-email { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+    @media (max-width: 600px) {
+      .nav-links { gap: 14px; }
+      .nav-links a { font-size: 12px; }
+    }
+    /* ===== TURBO TOURIST ===== */
+    .hero-app-icon { width: 112px; height: 112px; border-radius: 26px; display: block; margin: 0 auto 18px; box-shadow: 0 10px 30px rgba(0,0,0,.45); }
+    .hero-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 12px; }
+    .btn-play, .btn-notify { display: inline-flex; align-items: center; gap: 8px; padding: 14px 26px; border-radius: 14px; font-weight: 700; font-size: 15px; text-decoration: none; font-family: 'DM Sans', sans-serif; transition: transform 0.2s, border-color 0.2s; }
+    .btn-play { background: var(--accent); color: var(--bg); }
+    .btn-notify { background: var(--surface); border: 1px solid var(--border); color: var(--heading); }
+    .btn-play:hover, .btn-notify:hover { transform: translateY(-2px); }
+    .btn-play:focus-visible, .btn-notify:focus-visible, .waitlist-form button:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+    .demo { padding: 50px 0; border-top: 1px solid var(--border); }
+    .demo-card { display: grid; grid-template-columns: 200px 1fr; gap: 28px; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 24px; }
+    .demo-card img { width: 100%; border-radius: 16px; border: 1px solid var(--border); display: block; }
+    .demo-card p { margin-bottom: 18px; }
+    .shots { display: flex; gap: 14px; overflow-x: auto; padding: 4px 2px 12px; margin-top: 28px; scroll-snap-type: x mandatory; }
+    .shots figure { flex: 0 0 170px; scroll-snap-align: start; }
+    .shots img { width: 170px; border-radius: 14px; border: 1px solid var(--border); display: block; }
+    .shots figcaption { font-size: 12px; color: var(--text-muted); margin-top: 6px; text-align: center; }
+    .waitlist { padding: 50px 0; border-top: 1px solid var(--border); scroll-margin-top: 20px; }
+    .waitlist-box { background: var(--surface); border: 1px solid rgba(251,191,36,.2); border-radius: 20px; padding: 28px; }
+    .waitlist-box > p { margin-bottom: 20px; }
+    .waitlist-form { display: flex; flex-direction: column; gap: 16px; max-width: 460px; }
+    .waitlist-form fieldset { border: 0; }
+    .waitlist-form legend { font-size: 14px; font-weight: 600; color: var(--heading); margin-bottom: 10px; }
+    .platforms { display: flex; gap: 10px; flex-wrap: wrap; }
+    .platform-opt { position: relative; }
+    .platform-opt input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+    .platform-opt span { display: inline-block; padding: 10px 20px; border-radius: 12px; border: 1px solid var(--border); background: var(--bg); color: var(--text); font-weight: 600; font-size: 14px; transition: all 0.2s; }
+    .platform-opt input:checked + span { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
+    .platform-opt input:focus-visible + span { outline: 2px solid var(--green); outline-offset: 2px; }
+    .detected { font-size: 12px; color: var(--text-muted); margin-top: 8px; min-height: 18px; }
+    .waitlist-form label.field { font-size: 14px; font-weight: 600; color: var(--heading); display: flex; flex-direction: column; gap: 8px; }
+    .waitlist-form input[type="email"] { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; font-size: 15px; font-family: 'DM Sans', sans-serif; color: var(--heading); outline: none; }
+    .waitlist-form input[type="email"]:focus { border-color: var(--accent); }
+    .grownup { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; cursor: pointer; }
+    .grownup input { width: 18px; height: 18px; margin-top: 4px; accent-color: #fbbf24; flex: none; }
+    .waitlist-form button { align-self: flex-start; background: var(--accent); color: var(--bg); border: 0; border-radius: 12px; padding: 13px 24px; font-size: 15px; font-weight: 700; font-family: 'DM Sans', sans-serif; cursor: pointer; }
+    .waitlist-note { font-size: 12px; color: var(--text-muted); line-height: 1.6; }
+    .waitlist-note a { color: var(--accent); }
+    @media (max-width: 600px) {
+      .demo-card { grid-template-columns: 1fr; text-align: center; }
+      .demo-card img { max-width: 220px; margin: 0 auto; }
+    }
+  </style>
+  <script type="application/ld+json">
+    {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Turbo Tourist",
+    "description": "An arcade driving game for kids 6+: race your SUV through seven world cities to reach the landmark before the clock runs out. No ads, no tracking, no in-app purchases.",
+    "operatingSystem": "iOS, Android",
+    "applicationCategory": "GameApplication",
+    "offers": { "@type": "Offer", "price": "2.99", "priceCurrency": "USD" },
+    "contentRating": "Everyone",
+    "author": { "@type": "Organization", "name": "Star Pixel Games", "url": "https://starpixelgames.com" },
+    "image": "https://starpixelgames.com/turbo-tourist/icon.png"
+    }
+  </script>
+</head>
+<body>
+
+  <!-- ===== GLOBAL NAV (same on every page, do not edit) ===== -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="nav-star" aria-hidden="true">
+          <rect x="37.6" y="0" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="-3.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="78.4" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+        </svg>
+        <span class="nav-brand-text"><span class="star-word">Star</span> Pixel Games</span>
+      </a>
+      <div class="nav-links">
+        <a href="/#games">Games</a>
+        <a href="/about">About</a>
+        <a href="/press">Press</a>
+        <a href="/color-catcher/support">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <section class="hero">
+      <img class="hero-app-icon" src="/turbo-tourist/icon.png" alt="Turbo Tourist app icon: a red SUV driving toward the Eiffel Tower, Empire State Building and Big Ben" width="112" height="112">
+      <h1 class="hero-title">Turbo <span>Tourist</span></h1>
+      <p class="hero-desc">Hop in your SUV and race to the world's landmarks before the clock runs out. Seven cities, a garage full of SUVs and two secret bonus tracks.</p>
+
+      <div class="price-badge">
+        $2.99 <small>• One-time purchase, no ads ever</small>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn-play" href="/turbo-tourist/play/">▶ Play the free New York drive</a>
+        <a class="btn-notify" href="#waitlist">Get notified at launch</a>
+      </div>
+      <p class="store-coming">Coming soon to the App Store and Google Play · Ages 6+</p>
+    </section>
+
+    <section class="demo">
+      <div class="section-label">Try it first</div>
+      <h2 class="section-heading">Drive New York for free</h2>
+      <div class="demo-card">
+        <img src="/turbo-tourist/shot-newyork.jpg" alt="Turbo Tourist gameplay: a red SUV driving through New York toward Central Park" width="440" height="956" loading="lazy">
+        <div>
+          <p>Play the first city right here in your browser, on a phone or a computer. Race through Manhattan and reach Central Park before the clock runs out. Nothing to install, nothing saved, nothing tracked.</p>
+          <a class="btn-play" href="/turbo-tourist/play/">▶ Play New York</a>
+        </div>
+      </div>
+      <div class="shots" aria-label="Screenshots from the full game">
+        <figure><img src="/turbo-tourist/shot-paris-fork.jpg" alt="A fork in the road in Paris: short busy road or long road with more stars" width="440" height="956" loading="lazy"><figcaption>Pick your road in Paris</figcaption></figure>
+        <figure><img src="/turbo-tourist/shot-garage.jpg" alt="The garage with six SUVs to buy with stars" width="440" height="956" loading="lazy"><figcaption>Six SUVs in the garage</figcaption></figure>
+        <figure><img src="/turbo-tourist/shot-moon.jpg" alt="The secret Moon bonus track with flying saucers" width="440" height="956" loading="lazy"><figcaption>Secret Moon race</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="section-label">Features</div>
+      <h2 class="section-heading">More than a race</h2>
+      <div class="features-grid">
+        <div class="feature">
+          <div class="feature-icon">🗺️</div>
+          <div class="feature-title">7 World Cities</div>
+          <div class="feature-desc">New York, Los Angeles, Paris, London, Abu Dhabi, Shanghai and Tokyo. Reach one landmark to unlock the next.</div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🚙</div>
+          <div class="feature-title">Your Garage</div>
+          <div class="feature-desc">Spend the stars you collect on six SUVs, from the little Pebble to the mighty Titan. Paint them any color.</div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🔀</div>
+          <div class="feature-title">Forks in the Road</div>
+          <div class="feature-desc">Take the short, busy road or the long road full of stars. Every drive is a choice.</div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🚓</div>
+          <div class="feature-title">Slow Zones</div>
+          <div class="feature-desc">Tap brake in the red zones or the police pull you over. A gentle lesson in road rules.</div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🍕</div>
+          <div class="feature-title">Pizza Jobs</div>
+          <div class="feature-desc">Deliver pizzas around New York and earn extra stars for the garage.</div>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🛸</div>
+          <div class="feature-title">Secret Bonus Tracks</div>
+          <div class="feature-desc">Earn enough stars to race flying saucers on the Moon, then rovers on Mars.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="howto">
+      <div class="section-label">How to Play</div>
+      <h2 class="section-heading">Easy to pick up</h2>
+      <div class="howto-steps">
+        <div class="howto-step"><div class="step-num">1</div><div class="step-text"><strong>Steer</strong> by holding the left or right side of the screen. The SUV speeds up by itself.</div></div>
+        <div class="howto-step"><div class="step-num">2</div><div class="step-text"><strong>Collect stars</strong> to fill your boost meter, then tap <strong>Boost</strong> to zoom ahead.</div></div>
+        <div class="howto-step"><div class="step-num">3</div><div class="step-text"><strong>Tap Brake</strong> at red slow zones to hold the speed limit.</div></div>
+        <div class="howto-step"><div class="step-num">4</div><div class="step-text"><strong>Reach the landmark</strong> before the clock hits zero to unlock the next city.</div></div>
+      </div>
+    </section>
+
+    <section class="waitlist" id="waitlist">
+      <div class="section-label">For grown-ups</div>
+      <h2 class="section-heading">Get an email when it launches</h2>
+      <div class="waitlist-box">
+        <p>Turbo Tourist is coming soon to iPhone and Android. Leave your email and we'll send you the store link for your phone on launch day.</p>
+        <form class="waitlist-form" action="https://buttondown.com/api/emails/embed-subscribe/star_pixel_games" method="post" id="waitlist-form">
+          <fieldset>
+            <legend>Which phone will your child play on?</legend>
+            <div class="platforms">
+              <label class="platform-opt"><input type="radio" name="tag" value="turbo-tourist-iphone" id="pf-iphone" required><span>iPhone</span></label>
+              <label class="platform-opt"><input type="radio" name="tag" value="turbo-tourist-android" id="pf-android"><span>Android</span></label>
+            </div>
+            <p class="detected" id="pf-detected"></p>
+          </fieldset>
+          <label class="field" for="wl-email">Your email
+            <input type="email" name="email" id="wl-email" placeholder="you@example.com" autocomplete="email" required>
+          </label>
+          <label class="grownup" for="wl-adult"><input type="checkbox" id="wl-adult" required><span>I'm a parent or guardian, 18 or older</span></label>
+          <button type="submit" id="wl-submit">Notify me at launch</button>
+          <p class="waitlist-note">You'll get the launch email plus our occasional studio news, and you can unsubscribe in one click. Emails are sent through Buttondown. We never sell or share your address, and we don't track opens or clicks. See the <a href="/turbo-tourist/privacy/">privacy policy</a>.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="safety">
+      <div class="section-label">Parent Info</div>
+      <h2 class="section-heading">Safe for kids</h2>
+      <div class="safety-grid">
+        <div class="safety-item"><span class="safety-check">✓</span> No ads</div>
+        <div class="safety-item"><span class="safety-check">✓</span> No tracking</div>
+        <div class="safety-item"><span class="safety-check">✓</span> No in-app purchases</div>
+        <div class="safety-item"><span class="safety-check">✓</span> No internet needed</div>
+        <div class="safety-item"><span class="safety-check">✓</span> No flashing effects</div>
+        <div class="safety-item"><span class="safety-check">✓</span> No external links</div>
+        <div class="safety-item"><span class="safety-cross">✕</span> No data collection</div>
+        <div class="safety-item"><span class="safety-cross">✕</span> No accounts required</div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER (same on every page, do not edit) ===== -->
+    <footer class="footer">
+      <div class="footer-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+          <rect x="37.6" y="0" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="-3.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="78.4" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+        </svg>
+        <span class="footer-logo-text"><span class="star-word">Star</span> Pixel Games</span>
+      </div>
+      <div class="footer-links">
+        <a href="/color-catcher">Color Catcher</a>
+        <a href="/news">News</a>
+        <a href="/press">Press</a>
+        <a href="/about">About</a>
+        <a href="/color-catcher/privacy">Privacy Policy</a>
+        <a href="/color-catcher/support">Support</a>
+        <a href="mailto:hello@starpixelgames.com" class="footer-email">hello@starpixelgames.com</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://instagram.com/starpixelgames_" aria-label="Instagram">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61587839576198" aria-label="Facebook">Facebook</a>
+        <a href="https://www.pinterest.com/0e0tmhmb2lcxjc2wcc1uolpmh80pk7/" aria-label="Pinterest">Pinterest</a>
+      </div>
+      <p>&copy; 2026 Star Pixel Games. All rights reserved.</p>
+    </footer>
+  </div>
+  <script>
+    // Pre-select the phone type, and let the parent change it.
+    (function () {
+      var ua = navigator.userAgent || '', d = document.getElementById('pf-detected');
+      var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var android = /Android/.test(ua);
+      if (ios) { document.getElementById('pf-iphone').checked = true; d.textContent = 'We picked iPhone because you\'re on one. Tap Android to change.'; }
+      else if (android) { document.getElementById('pf-android').checked = true; d.textContent = 'We picked Android because you\'re on one. Tap iPhone to change.'; }
+    })();
+  </script>
+</body>
+</html>

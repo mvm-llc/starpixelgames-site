@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="/star-pixel-icon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/star-pixel-icon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/star-pixel-icon-16.png">
+  <link rel="apple-touch-icon" href="/star-pixel-icon-180.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turbo Tourist — Privacy Policy</title>
+  <meta name="description" content="Privacy policy for Turbo Tourist by Star Pixel Games. The app collects no data: no ads, no analytics, no accounts, works offline.">
+  <meta property="og:title" content="Turbo Tourist — Privacy Policy">
+  <meta property="og:description" content="Privacy policy for Turbo Tourist by Star Pixel Games. The app collects no data.">
+  <meta property="og:image" content="https://starpixelgames.com/og-turbo-tourist.png">
+  <meta property="og:url" content="https://starpixelgames.com/turbo-tourist/privacy/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://starpixelgames.com/og-turbo-tourist.png">
+  <!-- Privacy Policy -->
+  <link rel="canonical" href="https://starpixelgames.com/turbo-tourist/privacy/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #08090d;
+      --surface: #111318;
+      --surface-2: #181b22;
+      --border: #1e2430;
+      --text: #b8bec9;
+      --text-muted: #5c6370;
+      --heading: #f0f2f5;
+      --accent: #fbbf24;
+      --accent-glow: rgba(251, 191, 36, 0.15);
+      --accent-dim: rgba(251, 191, 36, 0.08);
+      --green: #34d399;
+      --green-dim: rgba(52, 211, 153, 0.08);
+      --blue: #38bdf8;
+      --pink: #f472b6;
+      --purple: #a78bfa;
+    }
+
+    body {
+      font-family: 'DM Sans', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed; inset: 0; opacity: 0.02;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    /* ===== GLOBAL NAV (do not edit) ===== */
+    .site-nav { padding: 18px 0; border-bottom: 1px solid var(--border); }
+    .nav-inner { max-width: 720px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-star { width: 22px; height: 22px; }
+    .nav-brand-text { font-family: 'DM Sans', -apple-system, sans-serif; font-weight: 700; font-size: 16px; color: var(--heading); letter-spacing: 0.3px; }
+    .nav-brand-text .star-word { color: var(--accent); }
+    .nav-links { display: flex; gap: 20px; }
+    .nav-links a { font-size: 13px; color: var(--text-muted); text-decoration: none; font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--accent); }
+
+    /* ===== CONTAINER ===== */
+    .container { max-width: 720px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin: 40px 0 48px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .app-icon { font-size: 48px; margin-bottom: 12px; display: block; }
+
+    .app-name {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(28px, 5vw, 36px);
+      font-weight: 700; color: var(--heading);
+      letter-spacing: -0.02em; margin-bottom: 4px;
+    }
+
+    .app-name span { color: var(--accent); }
+
+    .subtitle { font-size: 15px; color: var(--text-muted); font-weight: 500; }
+
+    .effective-date {
+      display: inline-block; margin-top: 16px;
+      padding: 6px 16px; border-radius: 20px;
+      background: var(--accent-dim);
+      border: 1px solid rgba(251,191,36,.12);
+      font-size: 13px; color: var(--accent); font-weight: 600;
+    }
+
+    /* TLDR */
+    .tldr {
+      background: var(--green-dim);
+      border: 1px solid rgba(52,211,153,.15);
+      border-radius: 16px; padding: 24px 28px; margin-bottom: 40px;
+    }
+
+    .tldr-label {
+      font-size: 12px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--green); margin-bottom: 8px;
+    }
+
+    .tldr p { font-size: 16px; font-weight: 600; color: var(--heading); line-height: 1.6; }
+
+    /* Sections */
+    .section { margin-bottom: 36px; }
+
+    .section-number {
+      font-size: 12px; font-weight: 700;
+      color: var(--accent); letter-spacing: 0.06em; margin-bottom: 6px;
+    }
+
+    h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 20px; font-weight: 600; color: var(--heading);
+      margin-bottom: 12px; letter-spacing: -0.01em;
+    }
+
+    p { margin-bottom: 12px; font-size: 15px; }
+
+    .check-list { list-style: none; padding: 0; margin: 12px 0; }
+
+    .check-list li {
+      position: relative; padding: 8px 0 8px 32px;
+      font-size: 15px; border-bottom: 1px solid var(--border);
+    }
+
+    .check-list li:last-child { border-bottom: none; }
+
+    .check-list li::before {
+      content: '✓'; position: absolute; left: 4px; top: 8px;
+      color: var(--green); font-weight: 700; font-size: 14px;
+    }
+
+    .no-list li::before { content: '✕'; color: var(--accent); }
+
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px; padding: 20px 24px; margin: 16px 0;
+    }
+
+    .info-card-label {
+      font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--text-muted); margin-bottom: 8px;
+    }
+
+    /* Contact */
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px; padding: 28px;
+      text-align: center; margin-top: 40px;
+    }
+
+    .contact-box h2 { margin-bottom: 8px; }
+
+    .contact-email {
+      display: inline-block; margin-top: 12px;
+      padding: 10px 24px; border-radius: 10px;
+      background: var(--accent-dim);
+      border: 1px solid rgba(251,191,36,.15);
+      color: var(--accent); font-weight: 600; font-size: 15px;
+      text-decoration: none; transition: background 0.2s;
+    }
+
+    .contact-email:hover { background: rgba(251,191,36,.15); }
+
+    /* ===== FOOTER (do not edit) ===== */
+    .footer { padding: 40px 0; border-top: 1px solid var(--border); text-align: center; color: var(--text-muted); font-size: 13px; }
+    .footer-logo { display: flex; justify-content: center; align-items: center; gap: 10px; margin-bottom: 16px; }
+    .footer-logo svg { width: 24px; height: 24px; }
+    .footer-logo-text { font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 14px; color: var(--heading); letter-spacing: 0.5px; }
+    .footer-logo-text .star-word { color: var(--accent); }
+    .footer-links { display: flex; gap: 20px; justify-content: center; margin-bottom: 12px; flex-wrap: wrap; }
+    .footer-links a { color: var(--text-muted); text-decoration: none; font-weight: 500; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--accent); }
+    .footer-social { display: flex; gap: 20px; justify-content: center; margin-bottom: 12px; }
+    .footer-social a { color: var(--text-muted); text-decoration: none; font-weight: 500; font-size: 13px; transition: color 0.2s; }
+    .footer-social a:hover { color: var(--accent); }
+    .footer-email { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+    @media (max-width: 600px) {
+      .nav-links { gap: 14px; }
+      .nav-links a { font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== GLOBAL NAV (same on every page, do not edit) ===== -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="nav-star" aria-hidden="true">
+          <rect x="37.6" y="0" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="-3.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="78.4" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+        </svg>
+        <span class="nav-brand-text"><span class="star-word">Star</span> Pixel Games</span>
+      </a>
+      <div class="nav-links">
+        <a href="/#games">Games</a>
+        <a href="/about">About</a>
+        <a href="/press">Press</a>
+        <a href="/color-catcher/support">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <header class="header">
+      <img src="/turbo-tourist/icon.png" alt="" width="72" height="72" style="width:72px;height:72px;border-radius:18px;display:block;margin:0 auto 14px">
+      <h1 class="app-name">Turbo <span>Tourist</span></h1>
+      <p class="subtitle">Privacy Policy</p>
+      <span class="effective-date">Effective: December 10, 2026</span>
+    </header>
+
+    <div class="tldr">
+      <div class="tldr-label">The short version</div>
+      <p>The Turbo Tourist app does not collect, store, or share any personal data. The game runs entirely on your device. There are no ads, no analytics, no accounts, and no internet connection is used. The only thing we ever hold is an email address a parent chooses to give us on our website's launch waitlist.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-number">01</div>
+      <h2>About Turbo Tourist</h2>
+      <p>Turbo Tourist is an arcade driving game designed for children ages 6 and up, developed by Star Pixel Games. Players steer an SUV through world cities to reach famous landmarks before the clock runs out. The game is a paid download with no in-app purchases and no advertisements.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-number">02</div>
+      <h2>Information the App Collects</h2>
+      <p>None. Turbo Tourist does not collect any personal information whatsoever.</p>
+      <ul class="check-list">
+        <li>No personal data (name, email, phone) is collected or transmitted</li>
+        <li>No location data is accessed</li>
+        <li>No device identifiers, advertising identifiers, or analytics are used</li>
+        <li>No photos, contacts, microphone, camera, or other device data is accessed</li>
+        <li>No cookies or tracking technologies are used</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-number">03</div>
+      <h2>Local Data Storage</h2>
+      <p>Turbo Tourist stores a small amount of game progress <strong>locally on your device only</strong>:</p>
+      <div class="info-card">
+        <div class="info-card-label">Stored on your device</div>
+        <ul class="check-list">
+          <li>Stars collected, cities unlocked, and best scores</li>
+          <li>SUVs owned, the chosen SUV, and its paint color</li>
+          <li>Settings (level, and the grown-ups panel options)</li>
+        </ul>
+      </div>
+      <p>This data never leaves your device. It is not transmitted to any server, and we have no access to it. Deleting the app deletes it.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-number">04</div>
+      <h2>Internet &amp; Network Access</h2>
+      <p>Turbo Tourist does not require an internet connection and does not make any network requests. On Android, the app does not even request internet permission. The free New York drive on this website also runs entirely in your browser and saves nothing.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-number">05</div>
+      <h2>Third-Party Services</h2>
+      <p>The Turbo Tourist app does not integrate any third-party services, SDKs, analytics platforms, advertising networks, or social media features.</p>
+      <ul class="check-list no-list">
+        <li>No advertising SDKs</li>
+        <li>No analytics or crash reporting services</li>
+        <li>No social media integrations</li>
+        <li>No third-party login services</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-number">06</div>
+      <h2>Our Website's Launch Waitlist</h2>
+      <p>Separately from the app, parents can choose to join a waitlist on <a href="/turbo-tourist/" style="color:var(--accent)">starpixelgames.com/turbo-tourist</a> to get an email when the game launches. If you join, we store:</p>
+      <div class="info-card">
+        <div class="info-card-label">Stored only if you join the waitlist</div>
+        <ul class="check-list">
+          <li>Your email address</li>
+          <li>Whether you chose iPhone or Android, so we send the right store link</li>
+        </ul>
+      </div>
+      <p>The waitlist is run through our newsletter service, Buttondown, which stores the address on our behalf. We use it only to send the launch email and our occasional studio news. We never sell or share it, and we don't track opens or clicks. Every email has a one-click unsubscribe link, and you can ask us to delete your address at any time by writing to us.</p>
+      <p>The waitlist is for adults only. We ask parents to confirm they are 18 or older, and we do not knowingly collect email addresses from children.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-number">07</div>
+      <h2>Children's Privacy</h2>
+      <p>Turbo Tourist is designed to be safe for children. We comply with the Children's Online Privacy Protection Act (COPPA), the EU General Data Protection Regulation (GDPR) as it applies to children, and Apple's and Google's policies for apps designed for children.</p>
+      <p>Since the app collects no data of any kind, there is no personal information from children (or any user) to protect, share, or delete. If you believe a child has joined our waitlist, email us and we will delete the address.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-number">08</div>
+      <h2>Your Rights</h2>
+      <p>The app holds no personal data about you, so there is nothing to access, correct, export, or delete. To remove local game progress, delete the app. If you joined the website waitlist, you can unsubscribe from any email or ask us to delete your address.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-number">09</div>
+      <h2>Changes to This Policy</h2>
+      <p>If we update this privacy policy, the revised version will be posted on this page with an updated effective date.</p>
+    </div>
+
+    <div class="contact-box">
+      <h2>Questions?</h2>
+      <p>If you have any questions about this privacy policy or Turbo Tourist, please reach out:</p>
+      <a href="mailto:hello@starpixelgames.com" class="contact-email">hello@starpixelgames.com</a>
+    </div>
+
+    <!-- ===== FOOTER (same on every page, do not edit) ===== -->
+    <footer class="footer">
+      <div class="footer-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+          <rect x="37.6" y="0" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="-3.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="78.4" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+        </svg>
+        <span class="footer-logo-text"><span class="star-word">Star</span> Pixel Games</span>
+      </div>
+      <div class="footer-links">
+        <a href="/color-catcher">Color Catcher</a>
+        <a href="/news">News</a>
+        <a href="/about">About</a>
+        <a href="/press">Press</a>
+        <a href="/color-catcher/privacy">Privacy Policy</a>
+        <a href="/color-catcher/support">Support</a>
+        <a href="mailto:hello@starpixelgames.com" class="footer-email">hello@starpixelgames.com</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://instagram.com/starpixelgames_" aria-label="Instagram">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61587839576198" aria-label="Facebook">Facebook</a>
+        <a href="https://www.pinterest.com/0e0tmhmb2lcxjc2wcc1uolpmh80pk7/" aria-label="Pinterest">Pinterest</a>
+      </div>
+      <p>&copy; 2026 Star Pixel Games. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>

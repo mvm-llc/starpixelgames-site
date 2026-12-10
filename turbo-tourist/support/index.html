@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="/star-pixel-icon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/star-pixel-icon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/star-pixel-icon-16.png">
+  <link rel="apple-touch-icon" href="/star-pixel-icon-180.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turbo Tourist — Support</title>
+  <meta name="description" content="Get help with Turbo Tourist by Star Pixel Games. FAQ, troubleshooting, and contact information.">
+  <meta property="og:title" content="Turbo Tourist — Support">
+  <meta property="og:description" content="Get help with Turbo Tourist by Star Pixel Games. FAQ, troubleshooting, and contact information.">
+  <meta property="og:image" content="https://starpixelgames.com/og-turbo-tourist.png">
+  <meta property="og:url" content="https://starpixelgames.com/turbo-tourist/support/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://starpixelgames.com/og-turbo-tourist.png">
+  <!-- Support -->
+  <link rel="canonical" href="https://starpixelgames.com/turbo-tourist/support/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #08090d;
+      --surface: #111318;
+      --surface-2: #181b22;
+      --border: #1e2430;
+      --text: #b8bec9;
+      --text-muted: #5c6370;
+      --heading: #f0f2f5;
+      --accent: #fbbf24;
+      --accent-glow: rgba(251, 191, 36, 0.15);
+      --accent-dim: rgba(251, 191, 36, 0.08);
+      --green: #34d399;
+      --green-dim: rgba(52, 211, 153, 0.08);
+      --blue: #38bdf8;
+      --pink: #f472b6;
+      --purple: #a78bfa;
+    }
+
+    body {
+      font-family: 'DM Sans', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed; inset: 0; opacity: 0.02;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    /* ===== GLOBAL NAV (do not edit) ===== */
+    .site-nav { padding: 18px 0; border-bottom: 1px solid var(--border); }
+    .nav-inner { max-width: 720px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-star { width: 22px; height: 22px; }
+    .nav-brand-text { font-family: 'DM Sans', -apple-system, sans-serif; font-weight: 700; font-size: 16px; color: var(--heading); letter-spacing: 0.3px; }
+    .nav-brand-text .star-word { color: var(--accent); }
+    .nav-links { display: flex; gap: 20px; }
+    .nav-links a { font-size: 13px; color: var(--text-muted); text-decoration: none; font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--accent); }
+
+    /* ===== CONTAINER ===== */
+    .container { max-width: 720px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin: 40px 0 48px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-icon { font-size: 48px; margin-bottom: 12px; display: block; }
+
+    .header-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(28px, 5vw, 36px);
+      font-weight: 700; color: var(--heading);
+      letter-spacing: -0.02em; margin-bottom: 8px;
+    }
+
+    .header-title span { color: var(--accent); }
+
+    .header-desc { font-size: 15px; color: var(--text-muted); max-width: 400px; margin: 0 auto; }
+
+    /* Contact card */
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px; padding: 28px;
+      text-align: center; margin-bottom: 40px;
+    }
+
+    .contact-card h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 20px; font-weight: 700;
+      color: var(--heading); margin-bottom: 8px;
+    }
+
+    .contact-card p { font-size: 14px; color: var(--text); margin-bottom: 16px; }
+
+    .contact-email {
+      display: inline-block;
+      padding: 12px 28px; border-radius: 12px;
+      background: var(--accent-dim);
+      border: 1px solid rgba(251,191,36,.15);
+      color: var(--accent); font-weight: 700; font-size: 16px;
+      text-decoration: none; transition: background 0.2s;
+    }
+
+    .contact-email:hover { background: rgba(251,191,36,.15); }
+
+    .response-note {
+      font-size: 12px; color: var(--text-muted);
+      margin-top: 12px;
+    }
+
+    /* FAQ */
+    .faq-section {
+      margin-bottom: 40px;
+    }
+
+    .section-label {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 12px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.1em; color: var(--accent); margin-bottom: 6px;
+    }
+
+    .section-heading {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(22px, 4vw, 28px);
+      font-weight: 700; color: var(--heading);
+      letter-spacing: -0.02em; margin-bottom: 24px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px; padding: 22px 24px;
+      margin-bottom: 12px;
+    }
+
+    .faq-q {
+      font-size: 15px; font-weight: 700;
+      color: var(--heading); margin-bottom: 8px;
+    }
+
+    .faq-a { font-size: 14px; color: var(--text); line-height: 1.6; }
+
+    .faq-a strong { color: var(--heading); }
+
+    /* Troubleshooting */
+    .trouble-section { margin-bottom: 40px; }
+
+    .trouble-item {
+      display: flex; gap: 14px; align-items: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px 22px;
+      margin-bottom: 10px;
+    }
+
+    .trouble-icon { font-size: 24px; flex-shrink: 0; margin-top: 2px; }
+
+    .trouble-title {
+      font-size: 15px; font-weight: 700;
+      color: var(--heading); margin-bottom: 4px;
+    }
+
+    .trouble-desc { font-size: 13px; color: var(--text); line-height: 1.6; }
+
+    /* ===== FOOTER (do not edit) ===== */
+    .footer { padding: 40px 0; border-top: 1px solid var(--border); text-align: center; color: var(--text-muted); font-size: 13px; }
+    .footer-logo { display: flex; justify-content: center; align-items: center; gap: 10px; margin-bottom: 16px; }
+    .footer-logo svg { width: 24px; height: 24px; }
+    .footer-logo-text { font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 14px; color: var(--heading); letter-spacing: 0.5px; }
+    .footer-logo-text .star-word { color: var(--accent); }
+    .footer-links { display: flex; gap: 20px; justify-content: center; margin-bottom: 12px; flex-wrap: wrap; }
+    .footer-links a { color: var(--text-muted); text-decoration: none; font-weight: 500; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--accent); }
+    .footer-social { display: flex; gap: 20px; justify-content: center; margin-bottom: 12px; }
+    .footer-social a { color: var(--text-muted); text-decoration: none; font-weight: 500; font-size: 13px; transition: color 0.2s; }
+    .footer-social a:hover { color: var(--accent); }
+    .footer-email { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+    @media (max-width: 600px) {
+      .nav-links { gap: 14px; }
+      .nav-links a { font-size: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== GLOBAL NAV (same on every page, do not edit) ===== -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="nav-star" aria-hidden="true">
+          <rect x="37.6" y="0" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="-3.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="78.4" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+        </svg>
+        <span class="nav-brand-text"><span class="star-word">Star</span> Pixel Games</span>
+      </a>
+      <div class="nav-links">
+        <a href="/#games">Games</a>
+        <a href="/about">About</a>
+        <a href="/press">Press</a>
+        <a href="/color-catcher/support">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <header class="header">
+      <img src="/turbo-tourist/icon.png" alt="" width="72" height="72" style="width:72px;height:72px;border-radius:18px;display:block;margin:0 auto 14px">
+      <h1 class="header-title">Turbo Tourist <span>Support</span></h1>
+      <p class="header-desc">Need help? Check the FAQ below, or reach out directly.</p>
+    </header>
+
+    <div class="contact-card">
+      <h2>Contact Us</h2>
+      <p>For bugs, questions, feedback, or anything else, we'd love to hear from you.</p>
+      <a href="mailto:hello@starpixelgames.com" class="contact-email">hello@starpixelgames.com</a>
+      <p class="response-note">We typically respond within 1–2 working days</p>
+    </div>
+
+    <div class="faq-section">
+      <div class="section-label">FAQ</div>
+      <h2 class="section-heading">Common questions</h2>
+
+      <div class="faq-item">
+        <div class="faq-q">What ages is Turbo Tourist designed for?</div>
+        <div class="faq-a">Children ages 6 and up. Beginner is slower with less traffic, and Expert is a real challenge for older kids and grown-ups.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">How do I play?</div>
+        <div class="faq-a">Hold the left or right side of the screen to steer. The SUV speeds up by itself. Tap <strong>Brake</strong> at a red slow zone to hold 55 km/h, and tap <strong>Boost</strong> when the meter is full.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">How do I unlock the next city?</div>
+        <div class="faq-a">Reach the current city's landmark before the clock hits zero. The more time you have left, the more big stars you earn.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">How do I unlock the Moon and Mars?</div>
+        <div class="faq-a">Earn 10 big stars across the cities to open the Moon race. Win the Moon race to open Mars. Grown-ups can also open both right away in the <strong>For grown-ups</strong> panel at the bottom of the Cities screen.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">The game is too fast for my child.</div>
+        <div class="faq-a">Choose <strong>Beginner</strong> on the Cities screen. In the <strong>For grown-ups</strong> panel you can also set Game speed to <strong>Slower</strong>, which works on top of any level.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">How do I open the For grown-ups panel?</div>
+        <div class="faq-a">Tap <strong>For grown-ups</strong> at the bottom of the Cities screen and answer the square of the number shown (for example, 18² = 324). It's there to keep settings out of small hands.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Are there ads or in-app purchases?</div>
+        <div class="faq-a"><strong>No.</strong> Turbo Tourist is a one-time purchase. The stars in the garage are earned by playing and can never be bought with real money.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Does Turbo Tourist collect any data about my child?</div>
+        <div class="faq-a"><strong>No.</strong> The app collects nothing and makes no network requests. Progress is stored only on your device. See our <a href="/turbo-tourist/privacy/" style="color:var(--accent)">full privacy policy</a>.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Will my child's progress be lost?</div>
+        <div class="faq-a">No. Progress is saved on the device and stays when the app is updated. It is deleted only if the app is deleted.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Does the game need the internet?</div>
+        <div class="faq-a"><strong>No.</strong> It works completely offline, so it's great for trips.</div>
+      </div>
+    </div>
+
+    <div class="trouble-section">
+      <div class="section-label">Troubleshooting</div>
+      <h2 class="section-heading">Common issues</h2>
+
+      <div class="trouble-item">
+        <div class="trouble-icon">🔇</div>
+        <div>
+          <div class="trouble-title">No sound</div>
+          <div class="trouble-desc">Check that the phone isn't on silent and the volume is up, and that the ♪ button in the game isn't turned off. Sound starts after the first tap.</div>
+        </div>
+      </div>
+
+      <div class="trouble-item">
+        <div class="trouble-icon">🚓</div>
+        <div>
+          <div class="trouble-title">Keeps getting pulled over</div>
+          <div class="trouble-desc">When "Slow zone ahead" appears, tap <strong>Brake</strong> once. The SUV then holds 55 until the zone ends, and the speed box turns green.</div>
+        </div>
+      </div>
+
+      <div class="trouble-item">
+        <div class="trouble-icon">🍕</div>
+        <div>
+          <div class="trouble-title">Pizza stops are hard</div>
+          <div class="trouble-desc">Steer into the blue bay on the right and hold Brake until you stop. On Beginner, the SUV brakes by itself once you're in the bay.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== FOOTER (same on every page, do not edit) ===== -->
+    <footer class="footer">
+      <div class="footer-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+          <rect x="37.6" y="0" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="-3.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="78.4" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+        </svg>
+        <span class="footer-logo-text"><span class="star-word">Star</span> Pixel Games</span>
+      </div>
+      <div class="footer-links">
+        <a href="/color-catcher">Color Catcher</a>
+        <a href="/news">News</a>
+        <a href="/press">Press</a>
+        <a href="/about">About</a>
+        <a href="/color-catcher/privacy">Privacy Policy</a>
+        <a href="/color-catcher/support">Support</a>
+        <a href="mailto:hello@starpixelgames.com" class="footer-email">hello@starpixelgames.com</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://instagram.com/starpixelgames_" aria-label="Instagram">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61587839576198" aria-label="Facebook">Facebook</a>
+        <a href="https://www.pinterest.com/0e0tmhmb2lcxjc2wcc1uolpmh80pk7/" aria-label="Pinterest">Pinterest</a>
+      </div>
+      <p>&copy; 2026 Star Pixel Games. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
