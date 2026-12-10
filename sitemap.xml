@@ -45,4 +45,24 @@
     <lastmod>2026-03-28</lastmod>
     <priority>0.4</priority>
   </url>
+  <url>
+    <loc>https://starpixelgames.com/turbo-tourist/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://starpixelgames.com/turbo-tourist/play/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://starpixelgames.com/turbo-tourist/privacy/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://starpixelgames.com/turbo-tourist/support/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.3</priority>
+  </url>
 </urlset>
