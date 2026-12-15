@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/svg+xml" href="/star-pixel-icon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/star-pixel-icon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/star-pixel-icon-16.png">
+  <link rel="apple-touch-icon" href="/star-pixel-icon-180.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Star Pixel Games — Privacy</title>
+  <meta name="description" content="Privacy at Star Pixel Games: our kids' games collect no data, show no ads and need no internet. Full policy for each game.">
+  <meta property="og:title" content="Star Pixel Games — Privacy">
+  <meta property="og:description" content="Privacy at Star Pixel Games: our kids' games collect no data, show no ads and need no internet. Full policy for each game.">
+  <meta property="og:image" content="https://starpixelgames.com/og-privacy.png">
+  <meta property="og:url" content="https://starpixelgames.com/privacy/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://starpixelgames.com/og-privacy.png">
+  <link rel="canonical" href="https://starpixelgames.com/privacy/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #08090d;
+      --surface: #111318;
+      --surface-2: #181b22;
+      --border: #1e2430;
+      --text: #b8bec9;
+      --text-muted: #5c6370;
+      --heading: #f0f2f5;
+      --accent: #fbbf24;
+      --accent-glow: rgba(251, 191, 36, 0.15);
+      --accent-dim: rgba(251, 191, 36, 0.08);
+      --green: #34d399;
+      --green-dim: rgba(52, 211, 153, 0.08);
+      --blue: #38bdf8;
+      --pink: #f472b6;
+      --purple: #a78bfa;
+    }
+
+    body {
+      font-family: 'DM Sans', -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed; inset: 0; opacity: 0.02;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+
+    /* ===== GLOBAL NAV (do not edit) ===== */
+    .site-nav { padding: 18px 0; border-bottom: 1px solid var(--border); }
+    .nav-inner { max-width: 720px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .nav-star { width: 22px; height: 22px; }
+    .nav-brand-text { font-family: 'DM Sans', -apple-system, sans-serif; font-weight: 700; font-size: 16px; color: var(--heading); letter-spacing: 0.3px; }
+    .nav-brand-text .star-word { color: var(--accent); }
+    .nav-links { display: flex; gap: 20px; }
+    .nav-links a { font-size: 13px; color: var(--text-muted); text-decoration: none; font-weight: 600; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--accent); }
+
+    /* ===== CONTAINER ===== */
+    .container { max-width: 720px; margin: 0 auto; padding: 0 24px; position: relative; z-index: 1; }
+
+    /* Header */
+    .header {
+      text-align: center;
+      margin: 40px 0 48px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-icon { font-size: 48px; margin-bottom: 12px; display: block; }
+
+    .header-title {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(28px, 5vw, 36px);
+      font-weight: 700; color: var(--heading);
+      letter-spacing: -0.02em; margin-bottom: 8px;
+    }
+
+    .header-title span { color: var(--accent); }
+
+    .header-desc { font-size: 15px; color: var(--text-muted); max-width: 400px; margin: 0 auto; }
+
+    /* Contact card */
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px; padding: 28px;
+      text-align: center; margin-bottom: 40px;
+    }
+
+    .contact-card h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 20px; font-weight: 700;
+      color: var(--heading); margin-bottom: 8px;
+    }
+
+    .contact-card p { font-size: 14px; color: var(--text); margin-bottom: 16px; }
+
+    .contact-email {
+      display: inline-block;
+      padding: 12px 28px; border-radius: 12px;
+      background: var(--accent-dim);
+      border: 1px solid rgba(251,191,36,.15);
+      color: var(--accent); font-weight: 700; font-size: 16px;
+      text-decoration: none; transition: background 0.2s;
+    }
+
+    .contact-email:hover { background: rgba(251,191,36,.15); }
+
+    .response-note {
+      font-size: 12px; color: var(--text-muted);
+      margin-top: 12px;
+    }
+
+    /* FAQ */
+    .faq-section {
+      margin-bottom: 40px;
+    }
+
+    .section-label {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 12px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.1em; color: var(--accent); margin-bottom: 6px;
+    }
+
+    .section-heading {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: clamp(22px, 4vw, 28px);
+      font-weight: 700; color: var(--heading);
+      letter-spacing: -0.02em; margin-bottom: 24px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px; padding: 22px 24px;
+      margin-bottom: 12px;
+    }
+
+    .faq-q {
+      font-size: 15px; font-weight: 700;
+      color: var(--heading); margin-bottom: 8px;
+    }
+
+    .faq-a { font-size: 14px; color: var(--text); line-height: 1.6; }
+
+    .faq-a strong { color: var(--heading); }
+
+    /* Troubleshooting */
+    .trouble-section { margin-bottom: 40px; }
+
+    .trouble-item {
+      display: flex; gap: 14px; align-items: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px 22px;
+      margin-bottom: 10px;
+    }
+
+    .trouble-icon { font-size: 24px; flex-shrink: 0; margin-top: 2px; }
+
+    .trouble-title {
+      font-size: 15px; font-weight: 700;
+      color: var(--heading); margin-bottom: 4px;
+    }
+
+    .trouble-desc { font-size: 13px; color: var(--text); line-height: 1.6; }
+
+    /* ===== FOOTER (do not edit) ===== */
+    .footer { padding: 40px 0; border-top: 1px solid var(--border); text-align: center; color: var(--text-muted); font-size: 13px; }
+    .footer-logo { display: flex; justify-content: center; align-items: center; gap: 10px; margin-bottom: 16px; }
+    .footer-logo svg { width: 24px; height: 24px; }
+    .footer-logo-text { font-family: 'DM Sans', sans-serif; font-weight: 700; font-size: 14px; color: var(--heading); letter-spacing: 0.5px; }
+    .footer-logo-text .star-word { color: var(--accent); }
+    .footer-links { display: flex; gap: 20px; justify-content: center; margin-bottom: 12px; flex-wrap: wrap; }
+    .footer-links a { color: var(--text-muted); text-decoration: none; font-weight: 500; transition: color 0.2s; }
+    .footer-links a:hover { color: var(--accent); }
+    .footer-social { display: flex; gap: 20px; justify-content: center; margin-bottom: 12px; }
+    .footer-social a { color: var(--text-muted); text-decoration: none; font-weight: 500; font-size: 13px; transition: color 0.2s; }
+    .footer-social a:hover { color: var(--accent); }
+    .footer-email { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+    @media (max-width: 600px) {
+      .nav-links { gap: 14px; }
+      .nav-links a { font-size: 12px; }
+    }
+  </style>
+  <style>
+    .game-row { display:flex; gap:16px; align-items:center; padding:18px 0; border-bottom:1px solid var(--border); }
+    .game-row:last-child { border-bottom:none; }
+    .game-row img, .game-row .gi { width:56px; height:56px; border-radius:14px; flex-shrink:0; }
+    .game-row .gi { display:flex; align-items:center; justify-content:center; font-size:30px; background:var(--surface-2); }
+    .game-row h3 { font-size:17px; color:var(--heading); margin-bottom:4px; }
+    .game-row p { font-size:14px; color:var(--text); line-height:1.55; }
+    .game-row .links { display:flex; gap:14px; flex-wrap:wrap; margin-top:6px; }
+    .game-row .links a { color:var(--accent); font-weight:600; text-decoration:none; font-size:14px; }
+    .game-row .links a:hover { text-decoration:underline; }
+    .game-row .soon { color:var(--text-muted); font-size:13px; font-weight:600; }
+    .promise { list-style:none; margin:14px auto 4px; max-width:460px; text-align:left; }
+    .promise li { padding:6px 0 6px 28px; position:relative; color:var(--text); font-size:15px; }
+    .promise li::before { content:"✓"; position:absolute; left:4px; color:var(--accent); font-weight:700; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://starpixelgames.com/privacy/#webpage",
+        "url": "https://starpixelgames.com/privacy/",
+        "name": "Star Pixel Games — Privacy",
+        "isPartOf": {
+          "@id": "https://starpixelgames.com/#website"
+        },
+        "publisher": {
+          "@id": "https://starpixelgames.com/#organization"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://starpixelgames.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Privacy",
+            "item": "https://starpixelgames.com/privacy/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===== GLOBAL NAV (same on every page, do not edit) ===== -->
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" class="nav-star" aria-hidden="true">
+          <rect x="37.6" y="0" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="-3.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="78.4" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+        </svg>
+        <span class="nav-brand-text"><span class="star-word">Star</span> Pixel Games</span>
+      </a>
+      <div class="nav-links">
+        <a href="/#games">Games</a>
+        <a href="/about">About</a>
+        <a href="/press">Press</a>
+        <a href="/support/">Support</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <header class="header">
+      <h1 class="header-title">Star Pixel Games <span>Privacy</span></h1>
+      <p class="header-desc">The same promise in every game we make. Each game also has its own full privacy policy below.</p>
+    </header>
+
+    <div class="contact-card">
+      <h2>The short version</h2>
+      <p>Our games don't collect, store, or share personal data. Everything runs on the device.</p>
+      <ul class="promise">
+        <li>No ads and no in-app purchases</li>
+        <li>No analytics, tracking, or third-party SDKs</li>
+        <li>No accounts and no internet connection needed</li>
+        <li>Game progress stays on the device, and deleting the app deletes it</li>
+      </ul>
+      <p class="response-note">On this website, we only hold an email address if a parent chooses to join our newsletter or a game's launch waitlist. Questions: <a href="mailto:hello@starpixelgames.com" style="color:var(--accent)">hello@starpixelgames.com</a></p>
+    </div>
+
+    <div class="faq-section">
+      <div class="section-label">Full policies</div>
+      <h2 class="section-heading">Privacy policy for each game</h2>
+      <div class="game-row">
+        <div class="gi">🧺</div>
+        <div>
+          <h3><a href="/color-catcher/" style="color:inherit;text-decoration:none">Color Catcher</a></h3>
+          <p>Catching game for ages 4+. On the App Store and Google Play.</p>
+          <div class="links"><a href="/color-catcher/privacy/">Privacy policy</a><a href="/color-catcher/support/">Support &amp; FAQ</a></div>
+        </div>
+      </div>
+      <div class="game-row">
+        <img src="/turbo-tourist/icon.png" alt="" width="56" height="56">
+        <div>
+          <h3><a href="/turbo-tourist/" style="color:inherit;text-decoration:none">Turbo Tourist</a></h3>
+          <p>Arcade driving game for ages 6+. Coming soon to the App Store and Google Play.</p>
+          <div class="links"><a href="/turbo-tourist/privacy/">Privacy policy</a><a href="/turbo-tourist/support/">Support &amp; FAQ</a></div>
+        </div>
+      </div>
+      <div class="game-row">
+        <div class="gi">🐸</div>
+        <div>
+          <h3><a href="/lily-pad-hopper/" style="color:inherit;text-decoration:none">Lily Pad Hopper</a></h3>
+          <p>Side-scrolling adventure for ages 6+. In development.</p>
+          <div class="links"><span class="soon">Support and privacy pages will go up when it launches.</span></div>
+        </div>
+      </div>
+      <div class="game-row">
+        <div class="gi">🧱</div>
+        <div>
+          <h3><a href="/sky-builder/" style="color:inherit;text-decoration:none">Sky Builder</a></h3>
+          <p>Block-stacking puzzle game. In development.</p>
+          <div class="links"><span class="soon">Support and privacy pages will go up when it launches.</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== FOOTER (same on every page, do not edit) ===== -->
+    <footer class="footer">
+      <div class="footer-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+          <rect x="37.6" y="0" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="20.4" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="-3.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="78.4" y="40.8" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="37.6" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="61.2" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="17.2" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+          <rect x="58" y="81.6" width="16.8" height="16.8" rx="3.36" fill="#FBBF24"/>
+        </svg>
+        <span class="footer-logo-text"><span class="star-word">Star</span> Pixel Games</span>
+      </div>
+      <div class="footer-links">
+        <a href="/color-catcher">Color Catcher</a>
+        <a href="/turbo-tourist/">Turbo Tourist</a>
+        <a href="/news">News</a>
+        <a href="/press">Press</a>
+        <a href="/about">About</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/support/">Support</a>
+        <a href="mailto:hello@starpixelgames.com" class="footer-email">hello@starpixelgames.com</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://instagram.com/starpixelgames_" aria-label="Instagram">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61587839576198" aria-label="Facebook">Facebook</a>
+        <a href="https://www.pinterest.com/0e0tmhmb2lcxjc2wcc1uolpmh80pk7/" aria-label="Pinterest">Pinterest</a>
+      </div>
+      <p>&copy; 2026 Star Pixel Games. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>

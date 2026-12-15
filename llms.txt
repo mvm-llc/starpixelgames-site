@@ -21,6 +21,8 @@
 
 ## Parent information
 
+- [Privacy](https://starpixelgames.com/privacy/): the studio-wide privacy promise, with links to each game's full policy.
+- [Support](https://starpixelgames.com/support/): contact details and links to each game's FAQ.
 - [Color Catcher privacy policy](https://starpixelgames.com/color-catcher/privacy/): the app collects no data.
 - [Color Catcher support](https://starpixelgames.com/color-catcher/support/): FAQ and troubleshooting.
 - [Turbo Tourist privacy policy](https://starpixelgames.com/turbo-tourist/privacy/): the app collects no data; separate section on the website waitlist (email and phone type only, adults 18+ only, sent through Buttondown).
