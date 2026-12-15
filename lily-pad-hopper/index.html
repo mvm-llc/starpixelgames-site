@@ -90,6 +90,8 @@
     }
 
     .game-emoji { font-size: 72px; margin-bottom: 16px; display: block; }
+    .pixel-icon { display: block; width: 96px; height: 72px; margin: 0 auto 20px; image-rendering: pixelated; }
+    .pixel-shot { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--border); image-rendering: pixelated; margin: 8px 0 24px; }
 
     .page-header h1 {
       font-family: 'Fraunces', Georgia, serif;
@@ -273,7 +275,11 @@
           "@type": "PeopleAudience",
           "suggestedMinAge": 6
         },
-        "playMode": "SinglePlayer"
+        "playMode": "SinglePlayer",
+        "screenshot": [
+          "https://starpixelgames.com/lily-pad-hopper/pond-meadow.png",
+          "https://starpixelgames.com/lily-pad-hopper/forms.png"
+        ]
       },
       {
         "@type": "WebPage",
@@ -351,7 +357,7 @@
   <div class="container">
 
     <header class="page-header">
-      <span class="game-emoji">🐸🌿</span>
+      <img class="pixel-icon" src="/lily-pad-hopper/frog.png" alt="The Lily Pad Hopper frog in pixel art" width="96" height="72">
       <h1>Lily Pad Hopper</h1>
       <p class="tagline">A side-scrolling adventure in old-school pixel art. Run, hop and swim through five worlds, make friends along the way, and bring them all to the party at the castle. For kids 6+.</p>
       <div class="badges">
@@ -363,6 +369,8 @@
     </header>
 
     <main class="content">
+      <img class="pixel-shot" src="/lily-pad-hopper/pond-meadow.png" alt="Pixel-art scene from Pond Meadow: the frog hops over a pond with lily pads, collecting coins, with log piles, a flower bud, a snail and a dragonfly nearby" width="960" height="480">
+
       <div class="coming-soon-banner">
         <h2>Coming Soon</h2>
         <p>Lily Pad Hopper is in development. Want to know the moment it's ready? Email us at <a href="mailto:hello@starpixelgames.com">hello@starpixelgames.com</a> — we'll send one message, no spam, no tracking, just a launch alert.</p>
@@ -376,6 +384,7 @@
       </ul>
 
       <h2>Pick Who You Become</h2>
+      <img class="pixel-shot" src="/lily-pad-hopper/forms.png" alt="The five forms in pixel art: frog, wizard or princess, unicorn or dragon" width="960" height="336" loading="lazy">
       <p>Every hero starts out as a frog. Pick-ups along the way turn you into a wizard or a princess, and then into a unicorn or a dragon. You choose your looks at the start, and any mix works: a princess can become a dragon, a wizard can become a unicorn. Each form has its own moves on the A and B buttons. Only the frog can swim, and you can switch back to the frog whenever the path needs it.</p>
 
       <h2>Five Worlds From a Kid's Day</h2>
