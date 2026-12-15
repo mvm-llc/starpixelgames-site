@@ -8,7 +8,7 @@
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://starpixelgames.com/color-catcher" />
+  <meta property="og:url" content="https://starpixelgames.com/color-catcher/" />
   <meta property="og:title" content="Color Catcher — Fun Catching Game for Kids | Star Pixel Games" />
   <meta property="og:description" content="Catch falling stars, gems & treats! Ad-free, works offline, ages 4+. No tracking, no in-app purchases. $0.99 one-time." />
   <meta property="og:image" content="https://starpixelgames.com/og-color-catcher.png" />
@@ -25,7 +25,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Color Catcher — Catch Stars, Gems & Treats!</title>
   <meta name="description" content="Color Catcher: catch stars, dodge obstacles & climb the leaderboard! Ad-free, no tracking, works offline. Safe for kids ages 4+. Just $0.99 — no surprises." />  <!-- Color Catcher -->
-  <link rel="canonical" href="https://starpixelgames.com/color-catcher" />
+  <link rel="canonical" href="https://starpixelgames.com/color-catcher/" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
@@ -310,27 +310,144 @@
     }
   </style>
   <script type="application/ld+json">
-    {
+  {
     "@context": "https://schema.org",
-    "@type": "MobileApplication",
-    "name": "Color Catcher",
-    "description": "Catch falling stars, gems, and treats! Dodge bad items, grab power-ups, and climb the leaderboard. Ad-free, safe catching game for kids ages 4+.",
-    "operatingSystem": "iOS",
-    "applicationCategory": "GameApplication",
-    "offers": {
-      "@type": "Offer",
-      "price": "0.99",
-      "priceCurrency": "USD"
-    },
-    "contentRating": "Everyone",
-    "author": {
-      "@type": "Organization",
-      "name": "Star Pixel Games",
-      "url": "https://starpixelgames.com"
-    },
-    "screenshot": "https://starpixelgames.com/screenshots/color-catcher-gameplay.png",
-    "featureList": "No ads, No tracking, Works offline, Three difficulty levels, Leaderboard, Power-ups, COPPA compliant"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://starpixelgames.com/#organization",
+        "name": "Star Pixel Games",
+        "url": "https://starpixelgames.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://starpixelgames.com/star-pixel-icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Independent studio making mobile games for children with no ads, no tracking, no in-app purchases, and offline play. Pay once, everything included.",
+        "email": "hello@starpixelgames.com",
+        "foundingDate": "2026",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Van Melkebeke LLC",
+          "url": "https://vanmelkebeke.com/"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "hello@starpixelgames.com"
+        },
+        "sameAs": [
+          "https://instagram.com/starpixelgames_",
+          "https://www.facebook.com/profile.php?id=61587839576198",
+          "https://www.pinterest.com/0e0tmhmb2lcxjc2wcc1uolpmh80pk7/"
+        ]
+      },
+      {
+        "@type": [
+          "MobileApplication",
+          "VideoGame"
+        ],
+        "@id": "https://starpixelgames.com/color-catcher/#app",
+        "name": "Color Catcher",
+        "url": "https://starpixelgames.com/color-catcher/",
+        "description": "A catching game for kids ages 4+: move a basket to catch falling stars, gems and treats, dodge bad items, grab power-ups and climb a local leaderboard. Three difficulty levels.",
+        "applicationCategory": "GameApplication",
+        "genre": [
+          "Casual",
+          "Kids"
+        ],
+        "gamePlatform": [
+          "iOS",
+          "Android"
+        ],
+        "operatingSystem": "iOS, Android",
+        "playMode": "SinglePlayer",
+        "numberOfPlayers": 1,
+        "typicalAgeRange": "4-",
+        "audience": {
+          "@type": "PeopleAudience",
+          "suggestedMinAge": 4
+        },
+        "isFamilyFriendly": true,
+        "contentRating": "Everyone",
+        "datePublished": "2026-03",
+        "inLanguage": "en",
+        "image": "https://starpixelgames.com/og-colorcatcher.png",
+        "screenshot": "https://starpixelgames.com/og-colorcatcher.png",
+        "installUrl": [
+          "https://apps.apple.com/us/app/color-catcher-kids-game/id6760410995",
+          "https://play.google.com/store/apps/details?id=com.starpixelgames.colorcatcher"
+        ],
+        "sameAs": [
+          "https://apps.apple.com/us/app/color-catcher-kids-game/id6760410995",
+          "https://play.google.com/store/apps/details?id=com.starpixelgames.colorcatcher"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://starpixelgames.com/color-catcher/"
+        },
+        "featureList": [
+          "No ads",
+          "No tracking or data collection",
+          "No in-app purchases",
+          "Works offline",
+          "No social features",
+          "No external links",
+          "COPPA compliant",
+          "Three difficulty levels",
+          "Power-ups",
+          "Combo scoring",
+          "Local leaderboard"
+        ],
+        "author": {
+          "@id": "https://starpixelgames.com/#organization"
+        },
+        "publisher": {
+          "@id": "https://starpixelgames.com/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://starpixelgames.com/color-catcher/#webpage",
+        "url": "https://starpixelgames.com/color-catcher/",
+        "name": "Color Catcher",
+        "isPartOf": {
+          "@id": "https://starpixelgames.com/#website"
+        },
+        "publisher": {
+          "@id": "https://starpixelgames.com/#organization"
+        },
+        "inLanguage": "en-US",
+        "about": {
+          "@id": "https://starpixelgames.com/color-catcher/#app"
+        },
+        "mainEntity": {
+          "@id": "https://starpixelgames.com/color-catcher/#app"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://starpixelgames.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Color Catcher",
+            "item": "https://starpixelgames.com/color-catcher/"
+          }
+        ]
+      }
+    ]
+  }
   </script>
 </head>
 <body>

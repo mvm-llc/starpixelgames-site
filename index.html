@@ -246,17 +246,300 @@
     }
   </style>
   <script type="application/ld+json">
-    {
+  {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Star Pixel Games",
-    "url": "https://starpixelgames.com",
-    "logo": "https://starpixelgames.com/star-pixel-icon-512.png",
-    "description": "Fun, safe, ad-free mobile games for kids. No tracking, no in-app purchases, works offline.",
-    "email": "hello@starpixelgames.com",
-    "foundingDate": "2026",
-    "sameAs": []
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://starpixelgames.com/#organization",
+        "name": "Star Pixel Games",
+        "url": "https://starpixelgames.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://starpixelgames.com/star-pixel-icon-512.png",
+          "width": 512,
+          "height": 512
+        },
+        "description": "Independent studio making mobile games for children with no ads, no tracking, no in-app purchases, and offline play. Pay once, everything included.",
+        "email": "hello@starpixelgames.com",
+        "foundingDate": "2026",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Van Melkebeke LLC",
+          "url": "https://vanmelkebeke.com/"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "hello@starpixelgames.com"
+        },
+        "sameAs": [
+          "https://instagram.com/starpixelgames_",
+          "https://www.facebook.com/profile.php?id=61587839576198",
+          "https://www.pinterest.com/0e0tmhmb2lcxjc2wcc1uolpmh80pk7/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://starpixelgames.com/#website",
+        "url": "https://starpixelgames.com/",
+        "name": "Star Pixel Games",
+        "publisher": {
+          "@id": "https://starpixelgames.com/#organization"
+        },
+        "inLanguage": "en-US"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://starpixelgames.com/#webpage",
+        "url": "https://starpixelgames.com/",
+        "name": "Star Pixel Games — Fun Games for Kids",
+        "isPartOf": {
+          "@id": "https://starpixelgames.com/#website"
+        },
+        "publisher": {
+          "@id": "https://starpixelgames.com/#organization"
+        },
+        "inLanguage": "en-US",
+        "about": {
+          "@id": "https://starpixelgames.com/#organization"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://starpixelgames.com/#games",
+        "name": "Star Pixel Games titles",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@id": "https://starpixelgames.com/color-catcher/#app"
+            },
+            "url": "https://starpixelgames.com/color-catcher/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@id": "https://starpixelgames.com/turbo-tourist/#app"
+            },
+            "url": "https://starpixelgames.com/turbo-tourist/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@id": "https://starpixelgames.com/lily-pad-hopper/#game"
+            },
+            "url": "https://starpixelgames.com/lily-pad-hopper/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@id": "https://starpixelgames.com/sky-builder/#game"
+            },
+            "url": "https://starpixelgames.com/sky-builder/"
+          }
+        ]
+      },
+      {
+        "@type": [
+          "MobileApplication",
+          "VideoGame"
+        ],
+        "@id": "https://starpixelgames.com/color-catcher/#app",
+        "name": "Color Catcher",
+        "url": "https://starpixelgames.com/color-catcher/",
+        "description": "A catching game for kids ages 4+: move a basket to catch falling stars, gems and treats, dodge bad items, grab power-ups and climb a local leaderboard. Three difficulty levels.",
+        "applicationCategory": "GameApplication",
+        "genre": [
+          "Casual",
+          "Kids"
+        ],
+        "gamePlatform": [
+          "iOS",
+          "Android"
+        ],
+        "operatingSystem": "iOS, Android",
+        "playMode": "SinglePlayer",
+        "numberOfPlayers": 1,
+        "typicalAgeRange": "4-",
+        "audience": {
+          "@type": "PeopleAudience",
+          "suggestedMinAge": 4
+        },
+        "isFamilyFriendly": true,
+        "contentRating": "Everyone",
+        "datePublished": "2026-03",
+        "inLanguage": "en",
+        "image": "https://starpixelgames.com/og-colorcatcher.png",
+        "screenshot": "https://starpixelgames.com/og-colorcatcher.png",
+        "installUrl": [
+          "https://apps.apple.com/us/app/color-catcher-kids-game/id6760410995",
+          "https://play.google.com/store/apps/details?id=com.starpixelgames.colorcatcher"
+        ],
+        "sameAs": [
+          "https://apps.apple.com/us/app/color-catcher-kids-game/id6760410995",
+          "https://play.google.com/store/apps/details?id=com.starpixelgames.colorcatcher"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "price": "0.99",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://starpixelgames.com/color-catcher/"
+        },
+        "featureList": [
+          "No ads",
+          "No tracking or data collection",
+          "No in-app purchases",
+          "Works offline",
+          "No social features",
+          "No external links",
+          "COPPA compliant",
+          "Three difficulty levels",
+          "Power-ups",
+          "Combo scoring",
+          "Local leaderboard"
+        ],
+        "author": {
+          "@id": "https://starpixelgames.com/#organization"
+        },
+        "publisher": {
+          "@id": "https://starpixelgames.com/#organization"
+        }
+      },
+      {
+        "@type": [
+          "MobileApplication",
+          "VideoGame"
+        ],
+        "@id": "https://starpixelgames.com/turbo-tourist/#app",
+        "name": "Turbo Tourist",
+        "url": "https://starpixelgames.com/turbo-tourist/",
+        "description": "An arcade driving game for kids ages 6+: race an SUV through seven world cities to reach the landmark before the clock runs out, collect stars to buy SUVs, and unlock secret bonus tracks on the Moon and Mars. Coming soon to the App Store and Google Play.",
+        "applicationCategory": "GameApplication",
+        "genre": [
+          "Racing",
+          "Arcade",
+          "Kids"
+        ],
+        "gamePlatform": [
+          "iOS",
+          "Android"
+        ],
+        "operatingSystem": "iOS, Android",
+        "playMode": "SinglePlayer",
+        "numberOfPlayers": 1,
+        "typicalAgeRange": "6-",
+        "audience": {
+          "@type": "PeopleAudience",
+          "suggestedMinAge": 6
+        },
+        "isFamilyFriendly": true,
+        "contentRating": "Everyone",
+        "inLanguage": "en",
+        "image": "https://starpixelgames.com/turbo-tourist/icon.png",
+        "screenshot": [
+          "https://starpixelgames.com/turbo-tourist/shot-newyork.jpg",
+          "https://starpixelgames.com/turbo-tourist/shot-paris-fork.jpg",
+          "https://starpixelgames.com/turbo-tourist/shot-garage.jpg",
+          "https://starpixelgames.com/turbo-tourist/shot-moon.jpg"
+        ],
+        "gameLocation": [
+          "New York",
+          "Los Angeles",
+          "Paris",
+          "London",
+          "Abu Dhabi",
+          "Shanghai",
+          "Tokyo",
+          "The Moon",
+          "Mars"
+        ],
+        "creativeWorkStatus": "Coming soon",
+        "offers": {
+          "@type": "Offer",
+          "price": "2.99",
+          "priceCurrency": "USD",
+          "url": "https://starpixelgames.com/turbo-tourist/"
+        },
+        "featureList": [
+          "No ads",
+          "No tracking or data collection",
+          "No in-app purchases",
+          "Works offline",
+          "No social features",
+          "No external links",
+          "COPPA compliant",
+          "No flashing effects",
+          "7 world cities",
+          "Six SUVs to collect",
+          "Forks in the road",
+          "Slow zones",
+          "Pizza delivery jobs",
+          "Secret bonus tracks on the Moon and Mars",
+          "Free New York demo in the browser"
+        ],
+        "author": {
+          "@id": "https://starpixelgames.com/#organization"
+        },
+        "publisher": {
+          "@id": "https://starpixelgames.com/#organization"
+        }
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://starpixelgames.com/lily-pad-hopper/#game",
+        "name": "Lily Pad Hopper",
+        "url": "https://starpixelgames.com/lily-pad-hopper/",
+        "description": "A hop-and-explore frog adventure game for kids. In development, coming soon.",
+        "genre": [
+          "Adventure",
+          "Kids"
+        ],
+        "gamePlatform": [
+          "iOS",
+          "Android"
+        ],
+        "isFamilyFriendly": true,
+        "creativeWorkStatus": "In development",
+        "image": "https://starpixelgames.com/og-lily-pad-hopper.png",
+        "author": {
+          "@id": "https://starpixelgames.com/#organization"
+        },
+        "publisher": {
+          "@id": "https://starpixelgames.com/#organization"
+        }
+      },
+      {
+        "@type": "VideoGame",
+        "@id": "https://starpixelgames.com/sky-builder/#game",
+        "name": "Sky Builder",
+        "url": "https://starpixelgames.com/sky-builder/",
+        "description": "A block-stacking puzzle game for kids: time your drops, chain combos and build a tower to the clouds. In development, coming soon.",
+        "genre": [
+          "Puzzle",
+          "Kids"
+        ],
+        "gamePlatform": [
+          "iOS",
+          "Android"
+        ],
+        "isFamilyFriendly": true,
+        "creativeWorkStatus": "In development",
+        "image": "https://starpixelgames.com/og-sky-builder.png",
+        "author": {
+          "@id": "https://starpixelgames.com/#organization"
+        },
+        "publisher": {
+          "@id": "https://starpixelgames.com/#organization"
+        }
+      }
+    ]
+  }
   </script>
 </head>
 <body>
