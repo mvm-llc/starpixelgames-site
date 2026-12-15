@@ -16,7 +16,7 @@
 - [Turbo Tourist](https://starpixelgames.com/turbo-tourist/): an arcade driving game for ages 6+. Players race an SUV through seven cities (New York, Los Angeles, Paris, London, Abu Dhabi, Shanghai, Tokyo) to reach the landmark before the clock runs out, collect stars to buy six SUVs in the garage, deliver pizzas, and unlock secret bonus tracks on the Moon and Mars. Gentle road rules: brake in slow zones or the police pull you over. No flashing effects. $2.99 one-time purchase. Coming soon to the App Store and Google Play.
   - [Free New York drive](https://starpixelgames.com/turbo-tourist/play/): the first city, playable free in any browser on a phone or computer. Nothing to install, nothing saved, nothing tracked.
   - Parents can join a launch waitlist on the game page to get the store link for their child's phone (iPhone or Android) on launch day.
-- [Lily Pad Hopper](https://starpixelgames.com/lily-pad-hopper/): a hop-and-explore frog adventure. In development, coming soon.
+- [Lily Pad Hopper](https://starpixelgames.com/lily-pad-hopper/): a side-scrolling platform adventure in pixel art for ages 6+. The hero starts as a frog and becomes a wizard or princess, then a unicorn or dragon (players pick, any mix). Five worlds (Pond Meadow, School Yard, PE Class, Music Room, Science Lab), each ending in a friendly rock-paper-scissors match; friends made along the way come to a party at the castle. In development: the first world is playable and in testing with kids. Coming to iPhone and Android as a one-time purchase with all five worlds included.
 - [Sky Builder](https://starpixelgames.com/sky-builder/): a block-stacking puzzle game. In development, coming soon.
 
 ## Parent information
