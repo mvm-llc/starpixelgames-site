@@ -1,0 +1,41 @@
+# Star Pixel Games
+
+> Star Pixel Games is an independent studio making mobile games for children: no ads, no tracking, no in-app purchases, and they work offline. Parents pay once and the whole game is included. The studio is part of Van Melkebeke LLC, based in New York, and was founded in 2026.
+
+## The promise (every game)
+
+- No ads: no banners, no video ads, no sponsored content.
+- No data collection: no analytics, no accounts, nothing sent off the device. COPPA compliant.
+- No in-app purchases: one price, everything included.
+- Works offline: no internet connection needed.
+- No social features and no external links inside the games.
+
+## Games
+
+- [Color Catcher](https://starpixelgames.com/color-catcher/): a catching game for ages 4+. Players move a basket to catch falling stars, gems and treats, dodge bad items, use power-ups and climb a local leaderboard. Three difficulty levels. $0.99 one-time purchase. Available now on the [App Store](https://apps.apple.com/us/app/color-catcher-kids-game/id6760410995) and [Google Play](https://play.google.com/store/apps/details?id=com.starpixelgames.colorcatcher). Released March 2026.
+- [Turbo Tourist](https://starpixelgames.com/turbo-tourist/): an arcade driving game for ages 6+. Players race an SUV through seven cities (New York, Los Angeles, Paris, London, Abu Dhabi, Shanghai, Tokyo) to reach the landmark before the clock runs out, collect stars to buy six SUVs in the garage, deliver pizzas, and unlock secret bonus tracks on the Moon and Mars. Gentle road rules: brake in slow zones or the police pull you over. No flashing effects. $2.99 one-time purchase. Coming soon to the App Store and Google Play.
+  - [Free New York drive](https://starpixelgames.com/turbo-tourist/play/): the first city, playable free in any browser on a phone or computer. Nothing to install, nothing saved, nothing tracked.
+  - Parents can join a launch waitlist on the game page to get the store link for their child's phone (iPhone or Android) on launch day.
+- [Lily Pad Hopper](https://starpixelgames.com/lily-pad-hopper/): a side-scrolling platform adventure in pixel art for ages 6+. The hero starts as a frog and becomes a wizard or princess, then a unicorn or dragon (players pick, any mix). Five worlds (Pond Meadow, School Yard, PE Class, Music Room, Science Lab), each ending in a friendly rock-paper-scissors match; friends made along the way come to a party at the castle. In development: the first world is playable and in testing with kids. Coming to iPhone and Android as a one-time purchase with all five worlds included.
+- [Sky Builder](https://starpixelgames.com/sky-builder/): a block-stacking puzzle game. In development, coming soon.
+
+## Parent information
+
+- [Color Catcher privacy policy](https://starpixelgames.com/color-catcher/privacy/): the app collects no data.
+- [Color Catcher support](https://starpixelgames.com/color-catcher/support/): FAQ and troubleshooting.
+- [Turbo Tourist privacy policy](https://starpixelgames.com/turbo-tourist/privacy/): the app collects no data; separate section on the website waitlist (email and phone type only, adults 18+ only, sent through Buttondown).
+- [Turbo Tourist support](https://starpixelgames.com/turbo-tourist/support/): FAQ and troubleshooting.
+
+## Studio
+
+- [About](https://starpixelgames.com/about/): why the studio started and what makes the games different.
+- [News](https://starpixelgames.com/news/): launches and updates.
+- [Press kit](https://starpixelgames.com/press/): fact sheet, boilerplate and brand guidelines. Press assets on request.
+
+## Contact
+
+- Email: hello@starpixelgames.com
+- Instagram: https://instagram.com/starpixelgames_
+- Facebook: https://www.facebook.com/profile.php?id=61587839576198
+- Pinterest: https://www.pinterest.com/0e0tmhmb2lcxjc2wcc1uolpmh80pk7/
+- Parent company: [Van Melkebeke LLC](https://vanmelkebeke.com/)

@@ -1,4 +1,21 @@
+# Star Pixel Games — robots.txt
+# Search engines and AI assistants are welcome to read this site.
+# A plain-language summary for AI assistants is at https://starpixelgames.com/llms.txt
+
 User-agent: *
+Allow: /
+
+# AI search, assistant and training crawlers, named explicitly
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://starpixelgames.com/sitemap.xml
