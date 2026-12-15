@@ -26,6 +26,16 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://starpixelgames.com/privacy/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://starpixelgames.com/support/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://starpixelgames.com/color-catcher/privacy/</loc>
     <lastmod>2026-12-14</lastmod>
     <priority>0.3</priority>
