@@ -1043,7 +1043,7 @@ $('brake').addEventListener('pointerdown',e=>{e.preventDefault();keys.b=true;$('
 for(const ev of['pointerup','pointercancel','pointerleave'])$('brake').addEventListener(ev,()=>{keys.b=false;$('brake').classList.remove('hit')});
 $('mute').addEventListener('click',()=>{muted=!muted;$('mute').style.opacity=muted?.45:1});
 $('ragain').addEventListener('click',()=>startRun(city,undefined,job));
-$('rnext').addEventListener('click',()=>{try{window.top.location.href='/turbo-tourist/#waitlist'}catch(e){location.href='/turbo-tourist/#waitlist'}});
+$('rnext').addEventListener('click',()=>{try{window.top.location.href='/turbo-tourist/#get'}catch(e){location.href='/turbo-tourist/#get'}});
 $('rmenu').addEventListener('click',toMenu);
 function tab(n){for(const t of['Drive','Jobs','Garage']){$('tab'+t).setAttribute('aria-pressed',t===n);$('pane'+t).classList.toggle('on',t===n)}}
 for(const t of['Drive','Jobs','Garage'])$('tab'+t).addEventListener('click',()=>tab(t));
