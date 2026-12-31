@@ -392,7 +392,7 @@
         "@id": "https://starpixelgames.com/turbo-tourist/#app",
         "name": "Turbo Tourist",
         "url": "https://starpixelgames.com/turbo-tourist/",
-        "description": "An arcade driving game for kids ages 6+: race an SUV through seven world cities to reach the landmark before the clock runs out, collect stars to buy SUVs, and unlock secret bonus tracks on the Moon and Mars. Coming soon to the App Store and Google Play.",
+        "description": "An arcade driving game for kids ages 6+: race an SUV through seven world cities to reach the landmark before the clock runs out, collect stars to buy SUVs, and unlock secret bonus tracks on the Moon and Mars. Out now on Google Play, coming soon to the App Store.",
         "applicationCategory": "GameApplication",
         "genre": [
           "Racing",
@@ -432,7 +432,13 @@
           "The Moon",
           "Mars"
         ],
-        "creativeWorkStatus": "Coming soon",
+        "datePublished": "2026-12-15",
+        "installUrl": [
+          "https://play.google.com/store/apps/details?id=com.starpixelgames.turbotourist"
+        ],
+        "sameAs": [
+          "https://play.google.com/store/apps/details?id=com.starpixelgames.turbotourist"
+        ],
         "offers": {
           "@type": "Offer",
           "price": "1.99",
@@ -578,11 +584,20 @@
         $1.99 <small>• One-time purchase, no ads ever</small>
       </div>
 
+      <div class="store-buttons" id="get">
+        <a href="https://play.google.com/store/apps/details?id=com.starpixelgames.turbotourist"
+           target="_blank" rel="noopener noreferrer">
+            <img src="/google-play-badge.png"
+                 alt="Get it on Google Play"
+                 height="62">
+        </a>
+      </div>
+      <p class="store-coming">Out now on Google Play · Coming soon to the App Store · Ages 6+</p>
+
       <div class="hero-actions">
         <a class="btn-play" href="/turbo-tourist/play/">▶ Play the free New York drive</a>
-        <a class="btn-notify" href="#waitlist">Get notified at launch</a>
+        <a class="btn-notify" href="#waitlist">iPhone? Get notified</a>
       </div>
-      <p class="store-coming">Coming soon to the App Store and Google Play · Ages 6+</p>
     </section>
 
     <section class="demo">
@@ -652,18 +667,12 @@
 
     <section class="waitlist" id="waitlist">
       <div class="section-label">For grown-ups</div>
-      <h2 class="section-heading">Get an email when it launches</h2>
+      <h2 class="section-heading">iPhone: get an email when it launches</h2>
       <div class="waitlist-box">
-        <p>Turbo Tourist is coming soon to iPhone and Android. Leave your email and we'll send you the store link for your phone on launch day.</p>
+        <p>Turbo Tourist is out now on <a href="https://play.google.com/store/apps/details?id=com.starpixelgames.turbotourist" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">Google Play</a>. The iPhone version is coming soon to the App Store. Leave your email and we'll send you the link on launch day.</p>
         <form class="waitlist-form" action="https://buttondown.com/api/emails/embed-subscribe/star_pixel_games" method="post" id="waitlist-form">
-          <fieldset>
-            <legend>Which phone will your child play on?</legend>
-            <div class="platforms">
-              <label class="platform-opt"><input type="radio" name="tag" value="turbo-tourist-iphone" id="pf-iphone" required><span>iPhone</span></label>
-              <label class="platform-opt"><input type="radio" name="tag" value="turbo-tourist-android" id="pf-android"><span>Android</span></label>
-            </div>
-            <p class="detected" id="pf-detected"></p>
-          </fieldset>
+          <input type="hidden" name="tag" value="turbo-tourist-iphone">
+          <p class="detected" id="pf-detected"></p>
           <label class="field" for="wl-email">Your email
             <input type="email" name="email" id="wl-email" placeholder="you@example.com" autocomplete="email" required>
           </label>
@@ -729,13 +738,11 @@
     </footer>
   </div>
   <script>
-    // Pre-select the phone type, and let the parent change it.
+    // On an Android phone, point straight to Google Play instead of the iPhone waitlist.
     (function () {
-      var ua = navigator.userAgent || '', d = document.getElementById('pf-detected');
-      var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-      var android = /Android/.test(ua);
-      if (ios) { document.getElementById('pf-iphone').checked = true; d.textContent = 'We picked iPhone because you\'re on one. Tap Android to change.'; }
-      else if (android) { document.getElementById('pf-android').checked = true; d.textContent = 'We picked Android because you\'re on one. Tap iPhone to change.'; }
+      if (/Android/.test(navigator.userAgent || '')) {
+        document.getElementById('pf-detected').innerHTML = 'On Android? It\'s already out: <a href="https://play.google.com/store/apps/details?id=com.starpixelgames.turbotourist" target="_blank" rel="noopener noreferrer" style="color:var(--accent)">get it on Google Play</a>.';
+      }
     })();
   </script>
 </body>
